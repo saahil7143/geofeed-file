@@ -1,0 +1,4 @@
+IP prefix/subnet,Country_code,Region_code,City,Postal_code
+163.61.98.0/24,IN,IN-MH,Navi Mumbai,400709
+163.61.99.0/24,IN,IN-MH,Navi Mumbai,400709
+2401:EDA0::/32,IN,IN-MH,Navi Mumbai,400709
